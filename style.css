@@ -1,0 +1,151 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #E3F0FA;
+  -webkit-text-size-adjust: 100%;
+}
+
+#app {
+  position: absolute;
+  width: 500px;
+  height: 850px;
+}
+
+#gameCanvas {
+  display: block;
+}
+
+#username {
+  position: absolute;
+  bottom: 20px;
+  left: 30px;
+  font-size: 13px;
+  font-weight: bold;
+  font-family: sans-serif;
+  z-index: 10;
+}
+
+#usernameLink {
+  color: #AAB5FB;
+  text-decoration: none;
+  user-select: none;
+}
+
+#muteBtn {
+  position: absolute;
+  bottom: 0px;
+  right: 15px;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.decor {
+  position: absolute;
+  z-index: 5;
+}
+
+#titleImg {
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: auto;
+}
+
+#lightStar {
+  top: 5px;
+  left: 105px;
+  width: 50px;
+  height: 50px;
+  transform: rotate(-15deg);
+}
+
+#darkStar {
+  top: 5px;
+  left: 135px;
+  width: 65px;
+  height: 65px;
+  transform: rotate(15deg);
+}
+
+#yushiBubble {
+  top: 5px;
+  right: 120px;
+  width: 70px;
+  height: 70px;
+  transform: rotate(15deg);
+}
+
+#gameOverPopup, #youWinPopup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #E3F0FA;
+  padding: 25px;
+  border-radius: 20px;
+  border: 10px solid #B7D3F4;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  z-index: 20;
+}
+
+#gameOverText, #youWinText {
+  width: 200px;
+  margin-bottom: -5px;
+}
+
+#retryBtn, #retryWinBtn {
+  width: 120px;
+  height: auto;
+  cursor: pointer;
+}
+
+#retryBtn {
+  margin-top: -60px;
+}
+
+#retryWinBtn {
+  margin-top: -30px;
+}
+
+#startPage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #E3F0FA;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  z-index: 50;
+}
+
+#startTitle {
+  width: 150px;
+  height: auto;
+  animation: float 2s ease-in-out infinite alternate;
+}
+
+#playBtn {
+  width: 120px;
+  height: auto;
+  cursor: pointer;
+  margin-top: -80px;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  100% { transform: translateY(-10px); }
+}

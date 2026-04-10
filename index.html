@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="decor/diphmon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yushi Fangame</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="startPage">
+        <img src="decor/title.png" id="startTitle" />
+        <img src="decor/play.png" id="playBtn" />
+      </div>
+      <img src="decor/dark_star.png" class="decor top-left" id="darkStar" />
+      <img src="decor/light_star.png" class="decor top-left" id="lightStar" />
+      <img src="decor/yushi_bubble.png" class="decor top-right" id="yushiBubble" />
+      <img src="decor/title.png" class="decor" id="titleImg" />
+      <div id="username">
+        <a href="https://x.com/diphmon" target="_blank" id="usernameLink">@diphmon</a>
+      </div>
+      <img id="muteBtn" src="decor/unmute.png" />
+      <div id="gameOverPopup">
+        <img src="decor/game_over.png" id="gameOverText" />
+        <img src="decor/retry.png" id="retryBtn" />
+      </div>
+      <div id="youWinPopup">
+        <img src="decor/win.jpg" id="youWinText" />
+        <img src="decor/retry.png" id="retryWinBtn" />
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/matter.min.js"></script>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
